@@ -1,6 +1,6 @@
 NOTICES AND INFORMATION
 
-IBM Z Open Debug 5.6.10
+IBM Z Open Debug 5.6.11
 
 The IBM license agreement and any applicable information on the web
 download page for IBM products refers Licensee to this file for details
@@ -24,6 +24,10 @@ and all liability for errors and omissions or for any damages accruing
 from the use of this NOTICES file or its contents, including without
 limitation URLs or references to any third party websites.
 
+
+===========================================================================
+NOTICES AND INFORMATION for IBM Z Open Debug 5.6.11
+
 SUMMARY
 
 This Program's notices file includes the following licenses and/or notices
@@ -39,7 +43,6 @@ in respect of the identified components:
 - MIT License
 - Python 2.0
 - Unlicense license
-
 
 ======================================================================
 Apache Software License 2.0
@@ -272,11 +275,7 @@ Apache Software License 2.0:
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
-
-=====================================================================
-END OF Apache Software License 2.0 NOTICES AND INFORMATION
-=====================================================================
-
+   
 
 ======================================================================
 BSD-2-CLAUSE License
@@ -335,10 +334,6 @@ HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABI
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF 
 THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-=====================================================================
-END OF BSD-2-CLAUSE LICENSE NOTICES AND INFORMATION
-=====================================================================
-
 
 ======================================================================
 BSD-3-CLAUSE License
@@ -394,10 +389,6 @@ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS 
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-=====================================================================
-END OF BSD-3-CLAUSE LICENSE NOTICES AND INFORMATION
-=====================================================================
-
 
 ======================================================================
 ZERO-Clause BSD License
@@ -422,10 +413,6 @@ LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
 OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 
-=====================================================================
-END OF BSD 0-CLAUSE LICENSE NOTICES AND INFORMATION
-=====================================================================
-
 
 ======================================================================
 Blue Oak Model License 1.0.0
@@ -434,8 +421,11 @@ Blue Oak Model License 1.0.0
 The Program includes some or all of the following that IBM obtained under the 
 Blue Oak Model License 1.0.0:
 
+- @isaacs/nonrecursive-glob-match
+  Copyright (c) Isaac Z. Schlueter and Contributors
 - isexe
 - minimatch
+  Copyright (c) 2011-present Isaac Z. Schlueter and Contributors
 
 ----------------------------------------------------------------------
 
@@ -494,10 +484,6 @@ No contributor can revoke this license.
 without any warranty or condition, and no contributor
 will be liable to anyone for any damages related to this
 software or this license, under any kind of legal claim.***
-
-=====================================================================
-END OF Blue Oak Model License 1.0.0 NOTICES AND INFORMATION
-=====================================================================
 
 
 ======================================================================
@@ -797,10 +783,6 @@ version(s), and exceptions or additional permissions here}."
   look for such a notice.
 
   You may add additional accurate notices of copyright ownership.
-  
-=====================================================================
-END OF Eclipse Public License 2.0 NOTICES AND INFORMATION
-=====================================================================
 
 
 ======================================================================
@@ -874,10 +856,6 @@ ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
 WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
-
-=====================================================================
-END OF ISC LICENSE NOTICES AND INFORMATION
-=====================================================================
 
 
 ======================================================================
@@ -1212,7 +1190,7 @@ MIT License:
 - https-proxy-agent
   Copyright (c) 2013 Nathan Rajlich <nathan@tootallnate.net>
 - i18next
-  Copyright (c) 2025 i18next
+  Copyright (c) 2011-present i18next
 - i18next-browser-languagedetector
   Copyright (c) 2025 i18next
 - iconv-lite
@@ -1268,7 +1246,7 @@ MIT License:
 - kuler
   Copyright 2014 Arnout Kazemier
 - launder
-  Copyright (c) 2014 Zach Smith
+  Copyright (c) 2021 Apostrophe Technologies, Inc.
 - linkify-it
   Copyright (c) 2015 Vitaly Puzrin.
 - locate-path
@@ -1550,10 +1528,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-=====================================================================
-END OF MIT LICENSE NOTICES AND INFORMATION
-=====================================================================
-
 
 ======================================================================
 Python 2.0
@@ -1823,10 +1797,6 @@ WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT
 OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
-=====================================================================
-END OF PYTHON 2.0 LICENSE NOTICES AND INFORMATION
-=====================================================================
-
 
 ======================================================================
 Unlicense license
@@ -1864,16 +1834,12 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 For more information, please refer to <https://unlicense.org/>
 
-=====================================================================
-END OF Unlicense LICENSE NOTICES AND INFORMATION
-=====================================================================
-
 
 ======================================================================
-END OF NOTICES AND INFORMATION for IBM Z Open Debug 5.6.10
-======================================================================
+END OF NOTICES AND INFORMATION for IBM Z Open Debug 5.6.11
+===========================================================================
 
 
-L/N: L-HYMN-4UJ3UQ
-D/N: L-HYMN-4UJ3UQ
-P/N: L-HYMN-4UJ3UQ
+L/N: L-WGGT-WMCRRE
+D/N: L-WGGT-WMCRRE
+P/N: L-WGGT-WMCRRE
