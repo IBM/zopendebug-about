@@ -1,9 +1,15 @@
 # IBM Z® Open Debug Change Log
 
+## 5.6.11
+
+- `ccsSecured` Zowe connection profile property will now inherit the `rdsSecured` property if not specified.
+- Debug Adapter Protocol (DAP) messages exchanged with the Remote Debug Service for both debug and code coverage sessions are now written to the **IBM Z Open Debug** output log only when the `zopendebug.logger.logLevel` setting is set to `DEBUG`. Previously, DAP messages were written at the `INFO` level and were only captured for debug sessions.
+- Defect and security fixes.
+
 ## 5.6.10
 
 - Defect and security fixes.
- 
+
 ## 5.6.9
 
 - Added MCP support for basic interactive debug commands (stepping, running) and debug profile management in IBM Bob.
